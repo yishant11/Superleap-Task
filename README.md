@@ -35,21 +35,6 @@ A simple, responsive Kanban board application built with vanilla JavaScript, Nod
 - PostgreSQL with native pg driver
 - CORS enabled for cross-origin requests
 
-## Project Structure
-
-\`\`\`
-mini-kanban-board/
-├── frontend/
-│   ├── index.html          # Main HTML file
-│   ├── styles.css          # All CSS styles
-│   └── script.js           # Frontend JavaScript logic
-├── backend/
-│   ├── server.js           # Express server and API routes
-│   └── seed.js             # Database seeding script
-├── package.json            # Node.js dependencies
-├── .env.example            # Environment variables template
-└── README.md               # This file
-\`\`\`
 
 ## How to Run Locally
 
@@ -61,7 +46,7 @@ mini-kanban-board/
 
 1. **Clone the repository**
    \`\`\`bash
-   git clone <repository-url>
+   git clone <SuperLeap-Task>
    cd mini-kanban-board
    \`\`\`
 
@@ -156,30 +141,5 @@ CREATE TABLE tasks (
 3. **Immediate Persistence**: Better data safety but no offline capability
 4. **Position Recalculation**: Ensures data consistency but requires more database operations
 
-## What I'd Do Next
 
-### Short-term Improvements
-1. **Real-time Sync**: Implement WebSocket or Server-Sent Events for multi-user support
-2. **Offline Support**: Add service worker and IndexedDB caching
-3. **Better Error Handling**: Retry logic, optimistic updates, and better user feedback
-4. **Keyboard Navigation**: Full keyboard accessibility for drag & drop
-5. **Task Categories**: Add color-coded labels or categories
 
-### Long-term Enhancements
-1. **User Authentication**: Multi-user support with personal boards
-2. **Team Collaboration**: Shared boards with real-time collaboration
-3. **Advanced Features**: Due dates, attachments, comments, time tracking
-4. **Analytics**: Task completion metrics and productivity insights
-5. **Mobile App**: Native mobile application with push notifications
-6. **Integration**: Connect with external tools (GitHub, Slack, etc.)
-
-## Browser Support
-
-- Chrome/Edge 88+
-- Firefox 85+
-- Safari 14+
-- Mobile browsers with touch support
-
-## License
-
-MIT License - feel free to use this project as a starting point for your own Kanban board!
