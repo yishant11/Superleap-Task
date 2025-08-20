@@ -1,0 +1,28 @@
+{
+  "name": "mini-kanban-board",
+  "version": "1.0.0",
+  "description": "A mini Kanban board application with drag & drop functionality",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon  server.js",
+    "seed": "node connection.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "kanban",
+    "todo",
+    "drag-drop",
+    "mongodb"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
